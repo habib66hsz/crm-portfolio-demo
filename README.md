@@ -2,7 +2,9 @@
 
 A clean, independent English-language CRM prototype demonstrating customer and order administration, revenue reporting, and responsive application design.
 
-**Live demo:** https://habib66hsz.github.io/crm-portfolio-demo/
+**Live demo:** https://ledger-crm-portfolio-demo.habib-blue-boy.chatgpt.site
+
+GitHub Pages deployment is also configured; use the verified public demo above.
 
 ## Explore
 
